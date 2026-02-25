@@ -1,0 +1,16 @@
+{
+  "name": "fly-migration-runbooks",
+  "version": "1.0.0",
+  "description": "Generates pre-filled Render→Fly and Azure→Fly migration runbooks",
+  "type": "module",
+  "scripts": {
+    "generate": "tsx src/generate.ts",
+    "generate:render": "tsx src/generate.ts --provider render",
+    "generate:azure": "tsx src/generate.ts --provider azure"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
