@@ -4,7 +4,7 @@
   "description": "Generates pre-filled Render→Fly and Azure→Fly migration runbooks",
   "type": "module",
   "scripts": {
-    "generate": "tsx src/generate.ts",
+    "generate": "tsx src/generate.ts --provider all",
     "generate:render": "tsx src/generate.ts --provider render",
     "generate:azure": "tsx src/generate.ts --provider azure"
   },
